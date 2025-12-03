@@ -2,13 +2,13 @@
 name: Check for new n releases
 on:
   # Allow to manually trigger the workflow
-  workflow_dispatch:
+  workflow_dispatch: null
   # Run it every day at 5:00 UTC
   schedule:
-    - cron:  '0 5 * * *'
+    - cron: '0 5 * * *'
 jobs:
   updater:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - name: Fetch the source code
         uses: actions/checkout@v4
